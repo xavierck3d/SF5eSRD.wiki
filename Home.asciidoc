@@ -1,1 +1,3 @@
 Welcome to the SF5eSRD wiki!
+
+This should act as an index for various topics related to this project, though the main idea is simple: Convert the heavily fantasy-based Dungeons & Dragons 5e SRD to a sci-fi flavor. This will mostly be done by replacing names, references to magic, and changing various flavor text to suit something more along the lines of typical sci-fi fare.
